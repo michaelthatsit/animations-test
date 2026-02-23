@@ -1,0 +1,49 @@
+{
+    "displayName": "animation-test",
+    "uuid": "a3e91874-4254-4e23-8303-e681685687ab",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "flint",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": false
+    },
+    "messageKeys": {
+        "dummy": 10000
+    },
+    "resources": {
+        "media": [
+            {
+                "type": "raw",
+                "name": "TRAIN_HEAD",
+                "file": "images/train/head.pdc"
+            },
+            {
+                "type": "raw",
+                "name": "TRAIN_CAR",
+                "file": "images/train/car.pdc"
+            },
+            {
+                "type": "raw",
+                "name": "TRAIN_TAIL",
+                "file": "images/train/tail.pdc"
+            }
+        ]
+    },
+    "name": "animation-test",
+    "shortName": "animation-test",
+    "longName": "animation-test",
+    "versionLabel": "1.0",
+    "companyName": "MakeAwesomeHappen",
+    "appKeys": {
+        "dummy": 10000
+    },
+    "capabilities": []
+}
